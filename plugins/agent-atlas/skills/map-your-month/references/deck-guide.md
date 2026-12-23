@@ -97,8 +97,8 @@ Mark anything guessed with `[CHECK]`.
 ## Slide 7: The results session (`firstWin`)
 
 The slide's pitch and booking button are fixed. Fill in only `firstWin`: one sentence, 20 words or
-fewer, naming the first win Agent Atlas would build with them in the session, usually the
-chief-of-staff "waiting on you" list, starting with this week's deadlines.
+fewer, naming the first thing worth taking off their plate, usually the "waiting on you" list.
+The session is a conversation about the results. Never say something will be built or set up in it.
 
 ## Appendix
 

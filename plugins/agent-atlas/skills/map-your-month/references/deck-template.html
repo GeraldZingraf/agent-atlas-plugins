@@ -139,7 +139,7 @@ const DECK = {
     { what: "<the thing>", saw: "<what the scan saw>", hours: "<h/month with math, or not measured>", money: "<stated $, or empty>", takes: "<what it would take>" }
   ],
   chiefOfStaff: "<the chief of staff instructions, under 300 words, line breaks with \\n>",
-  firstWin: "<one sentence: the first win Agent Atlas would build with them in the session>",
+  firstWin: "<one sentence: the first thing worth taking off their plate>",
   thisWeek: [
     { due: "<day and date>", what: "<what>", who: "<who's waiting>", stake: "<stated $, or not stated>" }
   ],
@@ -281,19 +281,19 @@ const slides = [];
 
 // 7. The results session
 {
-  const { s, body } = slide("Free · 30 minutes", "Let's build your first win together", { dark: true, h1: true, navTitle: "Book your session" });
+  const { s, body } = slide("Free · 30 minutes", "Let's go through it together", { dark: true, h1: true, navTitle: "Book your session" });
   const row = el("div", "row"); row.style.cssText = "align-items:center;flex:1;gap:48px";
   const left = el("div"); left.style.cssText = "flex:1;display:flex;flex-direction:column;gap:28px";
   const steps = el("ol", "steps");
-  ["We walk through this deck with you and answer what it raised.",
-   "We set up your chief of staff with you, live, so it's working before we hang up.",
-   "We pick what to take off your plate next, and what it's worth."].forEach(t => steps.appendChild(el("li", null, t)));
+  ["We go through this deck with you and answer what it raised.",
+   "We talk about what the numbers show, and what they miss.",
+   "We pick what to take off your plate first."].forEach(t => steps.appendChild(el("li", null, t)));
   add(left, steps);
-  if (DECK.firstWin) add(left, add(el("div", "callout"), el("span", "tag", "We'll come ready with"), el("span", null, DECK.firstWin)));
+  if (DECK.firstWin) add(left, add(el("div", "callout"), el("span", "tag", "We'd start with"), el("span", null, DECK.firstWin)));
   const right = el("div"); right.style.cssText = "width:400px;flex:none;display:flex;flex-direction:column;gap:16px;align-items:flex-start";
   const a = el("a", "btn", "Book your free 30 minutes"); a.href = BOOKING_URL; a.target = "_blank"; a.rel = "noopener";
   add(right, a, el("p", "t", BOOKING_URL), el("p", "t",
-    "It helps to share your summary first, so we can plan your first win. Claude will show you exactly what it contains. No names, no email content."));
+    "It helps to share your summary first, so we can come prepared. Claude will show you exactly what it contains. No names, no email content."));
   add(body, add(row, left, right));
   slides.push(s);
 }
