@@ -120,9 +120,9 @@ in the chat.
 
 After the deck, explain the next step in your own words:
 
-> "Next step: the free 30-minute results session on slide 7. Gerald from Agent
-> Atlas goes through your results with you, what they show, and what to take off your plate first.
-> It helps him prepare if you share your share-safe summary before the call."
+> "Next step: the free 30-minute results session on slide 7. We'll go through your results with you,
+> what they show, and what to take off your plate first. It helps us prepare if you share your
+> share-safe summary before the call."
 
 Then write the share-safe summary (see the guide) and show it in full. Say plainly what it contains
 and what it doesn't: categories, counts, hours, dollar amounts, deadline counts, and the next five;
